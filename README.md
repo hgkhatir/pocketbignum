@@ -1,6 +1,6 @@
 # PocketBignum
 
-A maintained extension of [PocketBignum](https://github.com/arturo-lang/arturo/tree/ee39b97325966827dd65018262f1f7565c5c2deb/src/extras/pocketbignum), focused on correctness, security, testing, and GMP/MPFR compatibility for integration into Trust Wallet Core.
+A maintained extension of [PocketBignum](https://github.com/arturo-lang/arturo/tree/ee39b97325966827dd65018262f1f7565c5c2deb/src/extras/pocketbignum), focused on correctness, security, testing, and GMP/MPFR compatibility for integration in programs.
 
 ## Upstream
 
